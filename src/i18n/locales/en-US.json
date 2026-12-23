@@ -11,8 +11,8 @@
   "Oops. That did not work out well...": "Oops. That did not work out well...",
   "If you think this is wrong, try again.": "If you think this is wrong, try again.",
   "For security reasons, the requested URL needs to be on the same host!": "For security reasons, the requested URL needs to be on the same host!",
-  "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).",
-  "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.",
+  "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "The requested URL ({requestedUrl}) must be relative, or absolute with the same hostname as this page ({requiredUrl}).",
+  "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "No URL given. To show a file for download, add ?url=/my/url/to/img.jpg to the address.",
   "Could not download the file. Please try again.": "Could not download the file. Please try again.",
-  "Checking the files availability. Please wait.": "Checking the files availability. Please wait."
+  "Checking the files availability. Please wait.": "Checking whether the file is available. Please wait."
 }
