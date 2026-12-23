@@ -41,7 +41,7 @@
     </transition>
 
     <!-- UNSUPPORTED FILE TYPE! -->
-    <div v-else>unknown file type, not supported</div>
+    <div v-else>{{ $t('This file type is not supported.') }}</div>
   </div>
 </template>
 

@@ -46,7 +46,7 @@
 
   <!-- UNKNOWN STATUS: due to enum this cannot happen actually... -->
   <div v-else>
-    <div class="absolute-full flex flex-center">cannot display media (mediaStatus {{ mediaStatus }}, mediaType {{ mediaType }})</div>
+    <div class="absolute-full flex flex-center">{{ $t('This file cannot be displayed.') }}</div>
   </div>
 </template>
 

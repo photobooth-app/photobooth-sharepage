@@ -115,13 +115,13 @@ async function doShare() {
 
   const shareFile = {
     files: [file],
-    title: 'Your photobooth shot',
-    text: 'Check out this shot I took!',
+    title: t('Your photobooth shot'),
+    text: t('Check out this shot I took!'),
   }
   const shareUrl = {
     url: props.url.toString(),
-    title: 'Your photobooth shot',
-    text: 'Check out this shot I took!',
+    title: t('Your photobooth shot'),
+    text: t('Check out this shot I took!'),
   }
 
   if (navigator.canShare(shareFile)) {
