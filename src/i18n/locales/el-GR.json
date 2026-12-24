@@ -14,5 +14,14 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "Η ζητούμενη διεύθυνση URL ({requestedUrl}) πρέπει να είναι σχετική ή απόλυτη, αλλά να έχει το ίδιο όνομα κεντρικού υπολογιστή με αυτή τη σελίδα ({requiredUrl}).",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "Δεν έχει δοθεί URL για να εμφανιστεί το στοιχείο για λήψη. Πρέπει να προσθέσετε το ?url=/my/url/to/img.jpg στη διεύθυνση.",
   "Could not download the file. Please try again.": "Δεν ήταν δυνατή η λήψη του αρχείου. Προσπαθήστε ξανά.",
-  "Checking the files availability. Please wait.": "Έλεγχος της διαθεσιμότητας των αρχείων. Παρακαλώ περιμένετε."
+  "Checking the files availability. Please wait.": "Έλεγχος της διαθεσιμότητας των αρχείων. Παρακαλώ περιμένετε.",
+  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
+  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
+  "This device does not support sharing files.": "This device does not support sharing files.",
+  "Your photobooth shot": "Your photobooth shot",
+  "Check out this shot I took!": "Check out this shot I took!",
+  "This file cannot be displayed.": "This file cannot be displayed.",
+  "This file type is not supported.": "This file type is not supported.",
+  "Oops. Nothing here...": "Oops. Nothing here...",
+  "Back to start": "Back to start"
 }

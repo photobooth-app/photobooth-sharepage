@@ -14,5 +14,14 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "La URL solicitada ({requestedUrl}) debe ser relativa o absoluta pero con el mismo nombre de host que esta página ({requiredUrl}).",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "No se ha proporcionado una URL para mostrar el elemento para descargar. Tienes que añadir ?url=/my/url/to/img.jpg a la dirección.",
   "Could not download the file. Please try again.": "No se ha podido descargar el archivo. Inténtalo de nuevo.",
-  "Checking the files availability. Please wait.": "Comprobando la disponibilidad de los archivos. Por favor, espera."
+  "Checking the files availability. Please wait.": "Comprobando la disponibilidad de los archivos. Por favor, espera.",
+  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
+  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
+  "This device does not support sharing files.": "This device does not support sharing files.",
+  "Your photobooth shot": "Your photobooth shot",
+  "Check out this shot I took!": "Check out this shot I took!",
+  "This file cannot be displayed.": "This file cannot be displayed.",
+  "This file type is not supported.": "This file type is not supported.",
+  "Oops. Nothing here...": "Oops. Nothing here...",
+  "Back to start": "Back to start"
 }

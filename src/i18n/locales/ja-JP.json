@@ -14,5 +14,14 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "リクエストされたURL ({requestedUrl}) は、このページ ({requiredUrl}) と同じホスト名で、相対または絶対でなければなりません。",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "ダウンロード用のアイテムを表示するためのURLが指定されていません。アドレスに ?url=/my/url/to/img.jpg を追加する必要があります。",
   "Could not download the file. Please try again.": "ファイルをダウンロードできませんでした。もう一度お試しください。",
-  "Checking the files availability. Please wait.": "ファイルの可用性をチェックしています。しばらくお待ちください。"
+  "Checking the files availability. Please wait.": "ファイルの可用性をチェックしています。しばらくお待ちください。",
+  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
+  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
+  "This device does not support sharing files.": "This device does not support sharing files.",
+  "Your photobooth shot": "Your photobooth shot",
+  "Check out this shot I took!": "Check out this shot I took!",
+  "This file cannot be displayed.": "This file cannot be displayed.",
+  "This file type is not supported.": "This file type is not supported.",
+  "Oops. Nothing here...": "Oops. Nothing here...",
+  "Back to start": "Back to start"
 }

@@ -14,5 +14,14 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "Den forespurte URL-adressen ({requestedUrl}) må være relativ eller absolutt men samme vertsnavn som denne siden ({requiredUrl}).",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "Ingen URL gitt til å vise elementet for nedlasting. Du må legge til ?url=/my/url/to/img.jpg til adressen.",
   "Could not download the file. Please try again.": "Kunne ikke laste ned filen. Vennligst prøv igjen.",
-  "Checking the files availability. Please wait.": "Sjekker om filene. Vennligst vent."
+  "Checking the files availability. Please wait.": "Sjekker om filene. Vennligst vent.",
+  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
+  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
+  "This device does not support sharing files.": "This device does not support sharing files.",
+  "Your photobooth shot": "Your photobooth shot",
+  "Check out this shot I took!": "Check out this shot I took!",
+  "This file cannot be displayed.": "This file cannot be displayed.",
+  "This file type is not supported.": "This file type is not supported.",
+  "Oops. Nothing here...": "Oops. Nothing here...",
+  "Back to start": "Back to start"
 }
