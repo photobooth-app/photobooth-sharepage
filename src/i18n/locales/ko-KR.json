@@ -14,14 +14,5 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "요청된 URL({requestedUrl})은 이 페이지({requiredUrl})와 같은 상대 또는 절대 호스트명이어야 합니다.",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "다운로드할 항목을 표시할 URL이 없습니다. 주소에 ?url=/my/url/to/img.jpg를 추가해야 합니다.",
   "Could not download the file. Please try again.": "파일을 다운로드할 수 없습니다. 다시 시도하세요.",
-  "Checking the files availability. Please wait.": "파일 가용성을 확인 중입니다. 잠시만 기다려주세요.",
-  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
-  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
-  "This device does not support sharing files.": "This device does not support sharing files.",
-  "Your photobooth shot": "Your photobooth shot",
-  "Check out this shot I took!": "Check out this shot I took!",
-  "This file cannot be displayed.": "This file cannot be displayed.",
-  "This file type is not supported.": "This file type is not supported.",
-  "Oops. Nothing here...": "Oops. Nothing here...",
-  "Back to start": "Back to start"
+  "Checking the files availability. Please wait.": "파일 가용성을 확인 중입니다. 잠시만 기다려주세요."
 }

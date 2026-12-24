@@ -14,14 +14,5 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "A kért URL-nek ({requestedUrl}) relatívnak vagy abszolútnak kell lennie, de ugyanannak a hostnévnek, mint ennek az oldalnak ({requiredUrl}).",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "Nincs megadva URL a letölthető elem megjelenítéséhez. A címhez hozzá kell adnia a ?url=/my/url/to/img.jpg címet.",
   "Could not download the file. Please try again.": "Nem sikerült letölteni a fájlt. Kérjük, próbálja meg újra.",
-  "Checking the files availability. Please wait.": "A fájlok elérhetőségének ellenőrzése. Kérjük, várjon.",
-  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
-  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
-  "This device does not support sharing files.": "This device does not support sharing files.",
-  "Your photobooth shot": "Your photobooth shot",
-  "Check out this shot I took!": "Check out this shot I took!",
-  "This file cannot be displayed.": "This file cannot be displayed.",
-  "This file type is not supported.": "This file type is not supported.",
-  "Oops. Nothing here...": "Oops. Nothing here...",
-  "Back to start": "Back to start"
+  "Checking the files availability. Please wait.": "A fájlok elérhetőségének ellenőrzése. Kérjük, várjon."
 }

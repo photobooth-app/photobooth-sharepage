@@ -14,14 +14,5 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "请求的 URL ({requestedUrl}) 必须是相对或绝对 URL，但主机名必须与本页面 ({requiredUrl}) 相同。",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "未提供 URL 以显示供下载的项目。您需要在地址中添加 ?url=/my/url/to/img.jpg。",
   "Could not download the file. Please try again.": "无法下载文件。请重试。",
-  "Checking the files availability. Please wait.": "检查文件是否可用。请稍候。",
-  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
-  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
-  "This device does not support sharing files.": "This device does not support sharing files.",
-  "Your photobooth shot": "Your photobooth shot",
-  "Check out this shot I took!": "Check out this shot I took!",
-  "This file cannot be displayed.": "This file cannot be displayed.",
-  "This file type is not supported.": "This file type is not supported.",
-  "Oops. Nothing here...": "Oops. Nothing here...",
-  "Back to start": "Back to start"
+  "Checking the files availability. Please wait.": "检查文件是否可用。请稍候。"
 }

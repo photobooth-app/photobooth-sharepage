@@ -14,14 +14,5 @@
   "The requested URL ({requestedUrl}) must be relative or absolute but same hostname as this page ({requiredUrl}).": "Požadovaná adresa URL ({requestedUrl}) musí být relativní nebo absolutní, ale musí mít stejný název hostitele jako tato stránka ({requiredUrl}).",
   "No URL given to display item for download. You need to add ?url=/my/url/to/img.jpg to the address.": "Není uvedena adresa URL pro zobrazení položky ke stažení. Do adresy je třeba přidat ?url=/my/url/to/img.jpg.",
   "Could not download the file. Please try again.": "Soubor se nepodařilo stáhnout. Zkuste to prosím znovu.",
-  "Checking the files availability. Please wait.": "Kontrola dostupnosti souborů. Vyčkejte prosím.",
-  "The share functionality is only allowed for encrypted HTTPS hosts.": "Sharing only works over an encrypted HTTPS connection.",
-  "The share functionality is not supported by your browser.": "Your browser does not support sharing.",
-  "This device does not support sharing files.": "This device does not support sharing files.",
-  "Your photobooth shot": "Your photobooth shot",
-  "Check out this shot I took!": "Check out this shot I took!",
-  "This file cannot be displayed.": "This file cannot be displayed.",
-  "This file type is not supported.": "This file type is not supported.",
-  "Oops. Nothing here...": "Oops. Nothing here...",
-  "Back to start": "Back to start"
+  "Checking the files availability. Please wait.": "Kontrola dostupnosti souborů. Vyčkejte prosím."
 }
